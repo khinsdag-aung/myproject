@@ -1,0 +1,87 @@
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(to bottom, white, rgb(109, 109, 252));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(23, 2, 2);
+  position: relative;
+}
+
+.star {
+  position: absolute;
+  background: gold;
+  border-radius: 50%;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  0% {opacity: 0.2; transform: scale(1);}
+  50% {opacity: 1; transform: scale(1.5);}
+  100% {opacity: 0.2; transform: scale(1);}
+}
+
+.shooting-star {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: gold;
+  clip-path: polygon(
+    50% 0%, 61% 35%, 98% 35%, 
+    68% 57%, 79% 91%, 50% 70%, 
+    21% 91%, 32% 57%, 2% 35%, 
+    39% 35%
+  );
+  opacity: 0;
+  animation: shoot 5s linear forwards;
+}
+
+@keyframes shoot {
+  0% {opacity:1; transform: translate(0,0) rotate(0deg);}
+  100% {opacity:0; transform: translate(100vw,50vh) rotate(360deg);}
+}
+
+
+.thankyou-container {
+  text-align: center;
+  background: white;
+  padding: 60px 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  animation: fadeIn 1s ease forwards;
+}
+
+.thankyou-container h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  animation: slideDown 0.8s ease forwards;
+  color: rgb(2, 6, 11);
+}
+
+.thankyou-container p {
+  font-size: 20px;
+  margin-bottom: 40px;
+  animation: slideUp 0.8s ease forwards;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 12px 40px;
+  font-size: 18px;
+  border-radius: 12px;
+  background-color: rgb(49, 53, 74);
+  color: #f8f5f5;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background-color: gold;
+  color: white;
+}
+
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+@keyframes slideDown { from {opacity:0; transform:translateY(-30px);} to {opacity:1; transform:translateY(0);} }
+@keyframes slideUp { from {opacity:0; transform:translateY(30px);} to {opacity:1; transform:translateY(0);} }

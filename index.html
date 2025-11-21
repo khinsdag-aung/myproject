@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>専門学校コレクション</title>
+<link rel="stylesheet" href="confirm.css">
+</head>
+<body>
+  <div id="stars"></div><!-- 星用 --><!-- 星用 -->
+
+  <!-- ナビバー -->
+  <header class="navbar">
+    <div class="logo">専門学校コレクション</div>
+    <nav>
+      <ul>
+        <li><a href="#home">ホーム</a></li>
+        <li><a href="#schools">検索</a></li>
+        <li><a href="#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Heroセクション -->
+  <section id="home" class="hero">
+    <h1>あなたにピッタリの専門学校を見つけよう</h1>
+    <p>
+      このサイト一つで大阪の多くの専門学校を比較できます。<br>
+      学費や就職率、分野からあなたに最適な学校を簡単に探せます。
+    </p>
+
+    <div class="wave-slider">
+      <div class="wave-track">
+        <a href="https://www.hal.ac.jp/osaka"><img src="./photo/HAL大阪.jpg" alt="HAL大阪"></a>
+        <a href="https://www.odc.ac.jp/"><img src="photo/大阪デザイナー・アカデミー.jpg" alt="大阪デザイナー"></a>
+        <a href="https://www.ocmw.ac.jp/"><img src="photo/medical.jpg" alt="医療・福祉"></a>
+        <a href="https://www.mode.ac.jp/osaka"><img src="photo/fashion.jpg" alt="美容・ファッション"></a>
+        <a href="https://www.sanko.ac.jp/osaka-sports/"><img src="photo/sport.jpg" alt="スポーツ系"></a>
+        <a href="https://www.osm.ac.jp/"><img src="photo/music.jpg" alt="音楽・芸能"></a>
+        <a href="https://www.daicho.ac.jp/"><img src="photo/culinary.jpg" alt="調理・製菓"></a>
+        <a href="https://www.osakagaigo.ac.jp/"><img src="photo/language.jpg" alt="語学系"></a>
+        <a href="https://www.osaka-ue.ac.jp/faculty/business/"><img src="photo/business.jpg" alt="ビジネス・経営"></a>
+        <a href="https://www.oct.ac.jp/ok/for_high_schooler"><img src="photo/eng.jpg" alt="工学・機械"></a>
+        <a href="https://www.culinary.ac.jp/"><img src="photo/arg.jpg" alt="農業・環境"></a>
+        <a href="https://oswc.ac.jp/"><img src="photo/social.jpg" alt="会社"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学校検索セクション -->
+  <section id="schools" class="search-section">
+    <h2>学校検索</h2>
+    <div class="controls">
+      <select id="tuitionSearch">
+        <option value="">学費: すべて</option>
+        <option value="0-1000000">～100万円</option>
+        <option value="1000001-1200000">100～120万円</option>
+        <option value="1200001-1400000">120～140万円</option>
+        <option value="1400001-9999999">140万円～</option>
+      </select>
+
+      <select id="employmentSearch">
+        <option value="">就職率: すべて</option>
+        <option value="90-100">90%以上</option>
+        <option value="80-89">80～89%</option>
+        <option value="70-79">70～79%</option>
+        <option value="0-69">70%未満</option>
+      </select>
+
+      <select id="fieldFilter">
+        <option value="">分野: すべて</option>
+        <option value="IT・コンピュータ">IT・コンピュータ</option>
+        <option value="デザイン・アート">デザイン・アート</option>
+        <option value="ビジネス・経営">ビジネス・経営</option>
+        <option value="医療・看護・福祉">医療・看護・福祉</option>
+        <option value="美容・ファッション">美容・ファッション</option>
+        <option value="音楽・エンターテイメント">音楽・エンターテイメント</option>
+        <option value="建築・インテリア">建築・インテリア</option>
+        <option value="ゲーム・アニメ・CG">ゲーム・アニメ・CG</option>
+        <option value="調理・製菓">調理・製菓</option>
+        <option value="観光・ホテル">観光・ホテル</option>
+        <option value="スポーツ・トレーナー">スポーツ・トレーナー</option>
+        <option value="保育・教育">保育・教育</option>
+      </select>
+
+      <button id="searchBtn">検索</button>
+    </div>
+
+    <div id="result"></div>
+  </section>
+
+  <!-- Contactセクション -->
+  <section id="contact" class="contact-section">
+    <h2>お問い合わせ</h2>
+    <p>
+    専門学校コレクションをご覧いただきありがとうございます。<br>
+    本サイトに掲載されている学校情報や内容についてのご質問、修正依頼、<br>
+    または掲載をご希望の学校様からのお問い合わせは、<br>
+    下記のフォームよりお気軽にご連絡ください。<br><br>
+    内容を確認のうえ、担当者より折り返しご連絡いたします。
+  </p>
+    <form id="contactForm" action="https://formspree.io/f/mkgpldeo" method="POST">
+      <input type="text" name="name" placeholder="お名前" required>
+      <input type="email" name="email" placeholder="メールアドレス" required>
+      <textarea name="message" placeholder="お問い合わせ内容" required></textarea>
+      <button type="submit">送信</button>
+      <p id="formStatus"></p>
+    </form>
+    <div class="direct-contact">
+      <p>フォームからも、直接メールやLINEからもご連絡可能です。</p>
+      <p>📧  <a href="mailto:khinsdag21@gmail.com">Gmail</a></p>
+      <p>💬  <a href="https://line.me/R/ti/p/lynn210102" target="_blank">LINE</a></p>
+    </div>
+  </section>
+
+  <script src="confirm.js"></script>
+</body>
+</html>
